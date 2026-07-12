@@ -7,3 +7,4 @@
 ## Code Conventions
 - Write clean, human-readable code.
 - Prefer simple, responsive layout styling without heavy libraries.
+- Environment: VS Code
