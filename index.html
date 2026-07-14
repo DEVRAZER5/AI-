@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="settings-page">
+    <section class="settings-card">
+      <header class="settings-header">
+        <h1>Settings</h1>
+        <p>Manage your profile and appearance preferences.</p>
+      </header>
+
+      <form id="settings-form" class="settings-form" novalidate>
+        <div class="form-group">
+          <label for="username">Username</label>
+          <input
+            type="text"
+            id="username"
+            name="username"
+            autocomplete="username"
+            placeholder="Enter username"
+            aria-describedby="username-error"
+          >
+          <span id="username-error" class="error-message" role="alert"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            autocomplete="email"
+            placeholder="you@example.com"
+            aria-describedby="email-error"
+          >
+          <span id="email-error" class="error-message" role="alert"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="theme">Theme</label>
+          <select id="theme" name="theme" aria-describedby="theme-error">
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+          </select>
+          <span id="theme-error" class="error-message" role="alert"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="fontSize">Font size</label>
+          <select id="fontSize" name="fontSize" aria-describedby="fontSize-error">
+            <option value="14">Small (14px)</option>
+            <option value="16">Medium (16px)</option>
+            <option value="18">Large (18px)</option>
+            <option value="20">Extra large (20px)</option>
+          </select>
+          <span id="fontSize-error" class="error-message" role="alert"></span>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Save</button>
+          <button type="button" id="reset-btn" class="btn btn-secondary">Reset</button>
+        </div>
+
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="settings.js"></script>
+</body>
+</html>
